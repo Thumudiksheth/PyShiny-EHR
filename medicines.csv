@@ -1,0 +1,8 @@
+medicine_id,medicine_name,category,quantity,price,expiry_date
+1,Paracetamol,Tablet,500,2.5,2027-06-15
+2,Cetirizine,Tablet,200,3.0,2027-03-20
+3,Amoxicillin,Capsule,100,8.5,2027-01-10
+4,Vitamin C,Tablet,50,5.0,2027-02-15
+5,ORS,Powder,300,12.0,2027-08-25
+6,Azithromycin,Tablet,25,15.0,2027-04-10
+7,Ibuprofen,Tablet,150,4.5,2027-09-20
